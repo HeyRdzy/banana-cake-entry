@@ -12,7 +12,7 @@ steps with times and temperatures, two variation ideas and three fail-proof tips
 ## The recipe
 
 > ONE POUND, ONE PERFECT BANANA CAKE
-> Flour, butter, sugar: 1 lb (454 g) each; 9 large eggs (454 g); 5-6 black-spotted bananas, peeled, 454 g. + 2 tsp soda, 1 tsp baking powder, 1 tsp salt.
+> Flour, butter, sugar: 1 lb (454 g) each; 9 large eggs (454 g); 4-5 black-spotted bananas, peeled, 454 g. + 2 tsp soda, 1 tsp baking powder, 1 tsp salt.
 > 1. Oven 175C/350F. Room-temp butter + eggs. Grease + flour two 9x5-in loaf pans.
 > 2. Mash bananas to a pulp.
 > 3. Cream butter + sugar 4-5 min till pale. Add eggs one by one.
